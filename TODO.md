@@ -1,9 +1,11 @@
-# TODO - Designer Portfolio (HTML + CSS)
+# Portfolio Color Refresh — Rose · Mauve · Purple · Indigo
 
-- [x] Create project folder `designer-portfolio/`
-- [x] Add `designer-portfolio/index.html` (hero/about/projects/services/contact sections)
-- [x] Add `designer-portfolio/styles.css` (modern responsive styling)
-- [x] Add basic accessibility (semantic HTML, focus styles)
-- [ ] Verify by opening `designer-portfolio/index.html` in a browser
+## Palette: #F8B2B2 · #AF719D · #8B639B · #403D88
 
+## Steps
+- [x] Updated `:root` CSS variables with new rose/mauve/purple/indigo palette
+- [x] Updated body background gradients to soft rose-to-indigo tones
+- [x] Updated all element colors: skip-link, topbar, brand, nav, buttons, hero, pills, avatar-card, section dividers, section titles, cards, badges, chips, hover effects, contact, forms, footer, scrollbar, toast, focus styles
+- [x] Updated toast message text
+- [x] Ready for browser preview
 
