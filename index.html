@@ -10,6 +10,26 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+
+  <!-- Moving pointer cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Matrix code rain background -->
+  <canvas class="matrix-bg" id="matrixRain" aria-hidden="true"></canvas>
+
+  <!-- Floating coding symbols -->
+  <div class="code-symbols" aria-hidden="true">
+<span class="sym">{ / }</span>
+    <span class="sym">&#x3C;/&#x3E;</span>
+    <span class="sym">def</span>
+    <span class="sym">( )</span>
+    <span class="sym">import</span>
+    <span class="sym">&#x3C;div&#x3E;</span>
+    <span class="sym">lambda</span>
+    <span class="sym">&amp;&amp;</span>
+  </div>
+
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ============ TOPBAR ============ -->
@@ -40,7 +60,12 @@
       <div class="hero__grid">
         <div class="hero__content">
           <p class="eyebrow">Backend • Python • Flask • AI/ML • Cybersecurity</p>
-          <h1 class="hero__title">Motivated MCA student building secure full‑stack web applications.</h1>
+          <div class="terminal-line" aria-hidden="true">
+            <span class="prompt">$</span>
+            <span>poeace.init(developer)</span>
+            <span class="caret"></span>
+          </div>
+          <h1 class="hero__title">Motivated <span class="accent">MCA student</span> building secure <span class="accent">full‑stack</span> web applications.</h1>
           <p class="hero__subtitle">
             I have strong knowledge in Python, Flask, SQL, HTML/CSS/JavaScript and networking.
             I enjoy solving real-world problems with secure engineering and continuous learning.
@@ -92,21 +117,53 @@
     <section id="about" class="section">
       <div class="section__head">
         <h2 class="section__title">About</h2>
-        <p class="section__subtitle">Professional summary & focus areas</p>
+        <p class="section__subtitle">Professional summary &amp; focus areas</p>
       </div>
-      <div class="card card--wide hover-tilt">
-        <div class="card__body">
-          <h3 class="card__title">Professional Summary</h3>
-          <p class="lead">
-            Motivated Master of Computer Applications (MCA) student with strong knowledge of Python, Flask,
-            SQL, HTML, CSS, JavaScript, DBMS and networking.
-            Experienced in building full-stack web applications, AI-based academic projects,
-            and cybersecurity solutions.
-          </p>
-          <p>
-            Passionate about backend development, problem-solving, secure software engineering,
-            and continuous learning. Seeking Software Developer, Python Developer, or Backend Developer roles.
-          </p>
+      <div class="flip-card card--wide" tabindex="0">
+        <div class="flip-card__inner">
+          <div class="flip-card__face flip-card__front card">
+            <div class="card__body">
+              <h3 class="card__title">Professional Summary</h3>
+              <p class="lead">
+                Motivated Master of Computer Applications (MCA) student with strong knowledge of Python, Flask,
+                SQL, HTML, CSS, JavaScript, DBMS and networking.
+                Experienced in building full-stack web applications, AI-based academic projects,
+                and cybersecurity solutions.
+              </p>
+<p>
+                Passionate about backend development, problem-solving, secure software engineering,
+                and continuous learning. Seeking Software Developer, Python Developer, or Backend Developer roles.
+              </p>
+              <h4 class="card__subtitle">Education</h4>
+              <p class="lead">
+                Currently pursuing a Master of Computer Applications (MCA), with a focus on advanced
+                programming, database systems, software architecture and applied machine learning.
+              </p>
+              <h4 class="card__subtitle">Key Focus Areas</h4>
+              <ul class="list list--compact">
+                <li><span class="dot"></span>Backend Web Development (Python, Flask, REST APIs)</li>
+                <li><span class="dot"></span>AI/ML &amp; Data-Driven Applications</li>
+                <li><span class="dot"></span>Secure Software Engineering &amp; Cybersecurity</li>
+                <li><span class="dot"></span>Database Design &amp; Optimization (SQL, SQLite, MySQL)</li>
+                <li><span class="dot"></span>Responsive Front-End Development (HTML, CSS, JavaScript)</li>
+              </ul>
+              <p class="lead mt">
+                I thrive on turning complex problems into clean, reliable and scalable solutions —
+                and I am always exploring new technologies to grow as an engineer.
+              </p>
+            </div>
+          </div>
+          <div class="flip-card__face flip-card__back">
+            <div class="flip-card__back-inner">
+<div class="flip-card__back-icon">&#x3C;/&#x3E;</div>
+              <div class="flip-card__hint">hover to flip</div>
+              <h3 class="flip-card__back-title">About Poeace</h3>
+              <p class="flip-card__back-text">
+                Full-stack &amp; backend developer focused on secure, scalable web applications.
+                Building with Python, Flask, SQL and modern front-end technologies.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -120,50 +177,92 @@
         <h2 class="section__title">Technical Skills</h2>
         <p class="section__subtitle">Tools and technologies I use</p>
       </div>
-      <div class="skills">
-        <div class="card hover-tilt">
-          <div class="card__body">
-            <h3 class="card__title">Core Stack</h3>
-            <ul class="list">
-              <li><span class="dot"></span>Python</li>
-              <li><span class="dot"></span>Java</li>
-              <li><span class="dot"></span>JavaScript</li>
-              <li><span class="dot"></span>SQL</li>
-              <li><span class="dot"></span>HTML5</li>
-              <li><span class="dot"></span>CSS3</li>
-              <li><span class="dot"></span>Bootstrap</li>
-              <li><span class="dot"></span>Responsive Web Design</li>
-              <li><span class="dot"></span>Flask</li>
-              <li><span class="dot"></span>REST APIs</li>
-              <li><span class="dot"></span>SQLite / MySQL</li>
-              <li><span class="dot"></span>Git / GitHub / VS Code</li>
-            </ul>
+<div class="skills">
+        <div class="flip-card flip-card--back-first" tabindex="0">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__front card">
+              <div class="card__body">
+                <h3 class="card__title">Core Stack</h3>
+                <ul class="list">
+                  <li><span class="dot"></span>Python</li>
+                  <li><span class="dot"></span>Java</li>
+                  <li><span class="dot"></span>JavaScript</li>
+                  <li><span class="dot"></span>SQL</li>
+                  <li><span class="dot"></span>HTML5</li>
+                  <li><span class="dot"></span>CSS3</li>
+                  <li><span class="dot"></span>Bootstrap</li>
+                  <li><span class="dot"></span>Responsive Web Design</li>
+                  <li><span class="dot"></span>Flask</li>
+                  <li><span class="dot"></span>REST APIs</li>
+                  <li><span class="dot"></span>SQLite / MySQL</li>
+                  <li><span class="dot"></span>Git / GitHub / VS Code</li>
+                </ul>
+              </div>
+            </div>
+            <div class="flip-card__face flip-card__back">
+              <div class="flip-card__back-inner">
+                <div class="flip-card__back-icon">&#123; &#125;</div>
+                <div class="flip-card__hint">hover to flip</div>
+                <h3 class="flip-card__back-title">Core Stack</h3>
+                <p class="flip-card__back-text">
+                  12+ technologies across languages, frameworks, databases and developer tools.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="card hover-tilt">
-          <div class="card__body">
-            <h3 class="card__title">Core Computer Science</h3>
-            <ul class="list">
-              <li><span class="dot"></span>DBMS</li>
-              <li><span class="dot"></span>Operating Systems</li>
-              <li><span class="dot"></span>Computer Networks</li>
-              <li><span class="dot"></span>OOPS</li>
-              <li><span class="dot"></span>Data Structures</li>
-              <li><span class="dot"></span>SDLC</li>
-            </ul>
+<div class="flip-card flip-card--back-first" tabindex="0">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__front card">
+              <div class="card__body">
+                <h3 class="card__title">Core Computer Science</h3>
+                <ul class="list">
+                  <li><span class="dot"></span>DBMS</li>
+                  <li><span class="dot"></span>Operating Systems</li>
+                  <li><span class="dot"></span>Computer Networks</li>
+                  <li><span class="dot"></span>OOPS</li>
+                  <li><span class="dot"></span>Data Structures</li>
+                  <li><span class="dot"></span>SDLC</li>
+                </ul>
+              </div>
+            </div>
+            <div class="flip-card__face flip-card__back">
+              <div class="flip-card__back-inner">
+                <div class="flip-card__back-icon">def</div>
+                <div class="flip-card__hint">hover to flip</div>
+                <h3 class="flip-card__back-title">Computer Science</h3>
+                <p class="flip-card__back-text">
+                  Solid fundamentals in databases, systems, networks and object-oriented design.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="card hover-tilt">
-          <div class="card__body">
-            <h3 class="card__title">Soft Skills</h3>
-            <ul class="list">
-              <li><span class="dot"></span>Leadership</li>
-              <li><span class="dot"></span>Communication</li>
-              <li><span class="dot"></span>Teamwork</li>
-              <li><span class="dot"></span>Analytical Thinking</li>
-              <li><span class="dot"></span>Time Management</li>
-              <li><span class="dot"></span>Adaptability</li>
-            </ul>
+<div class="flip-card flip-card--back-first" tabindex="0">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__front card">
+              <div class="card__body">
+                <h3 class="card__title">Soft Skills</h3>
+                <ul class="list">
+                  <li><span class="dot"></span>Leadership</li>
+                  <li><span class="dot"></span>Communication</li>
+                  <li><span class="dot"></span>Teamwork</li>
+                  <li><span class="dot"></span>Analytical Thinking</li>
+                  <li><span class="dot"></span>Time Management</li>
+                  <li><span class="dot"></span>Adaptability</li>
+                </ul>
+              </div>
+            </div>
+            <div class="flip-card__face flip-card__back">
+              <div class="flip-card__back-inner">
+                <div class="flip-card__back-icon">( )</div>
+                <div class="flip-card__hint">hover to flip</div>
+                <h3 class="flip-card__back-title">Collaboration</h3>
+                <p class="flip-card__back-text">
+                  A team player with strong communication and problem-solving mindset.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -178,59 +277,98 @@
         <h2 class="section__title">Projects</h2>
       </div>
       <div class="grid grid--2">
-        <article class="card project hover-tilt">
-          <div class="card__body">
-            <div class="project__top">
-              <div>
-                <h3 class="card__title">CyberShield</h3>
-                <p class="muted">Cybersecurity web application (Flask • Python • SQLite)</p>
+        <article class="flip-card project" tabindex="0">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__front card">
+              <div class="card__body">
+                <div class="project__top">
+                  <div>
+                    <h3 class="card__title">CyberShield</h3>
+                    <p class="muted">Cybersecurity web application (Flask • Python • SQLite)</p>
+                  </div>
+                  <a class="badge badge--link" href="https://cybershield-3-g0n2.onrender.com" target="_blank" rel="noreferrer">Live Demo</a>
+                </div>
+                <ul class="list list--compact">
+                  <li>Developed a cybersecurity web application using Flask.</li>
+                  <li>Built secure authentication with SQLite database integration.</li>
+                  <li>Implemented Cookie Protection module.</li>
+                  <li>UPI Fraud Detection module.</li>
+                  <li>Ransomware Detection module.</li>
+                  <li>Designed Admin Dashboard for user management.</li>
+                  <li>Created responsive UI for desktop and mobile.</li>
+                </ul>
+                <div class="project__tech">
+                  <span class="chip">Python</span>
+                  <span class="chip">Flask</span>
+                  <span class="chip">SQLite</span>
+                  <span class="chip">HTML</span>
+                  <span class="chip">CSS</span>
+                  <span class="chip">JavaScript</span>
+                </div>
               </div>
-              <a class="badge badge--link" href="https://cybershield-3-g0n2.onrender.com" target="_blank" rel="noreferrer">Live Demo</a>
             </div>
-            <ul class="list list--compact">
-              <li>Developed a cybersecurity web application using Flask.</li>
-              <li>Built secure authentication with SQLite database integration.</li>
-              <li>Implemented Cookie Protection module.</li>
-              <li>UPI Fraud Detection module.</li>
-              <li>Ransomware Detection module.</li>
-              <li>Designed Admin Dashboard for user management.</li>
-              <li>Created responsive UI for desktop and mobile.</li>
-            </ul>
-            <div class="project__tech">
-              <span class="chip">Python</span>
-              <span class="chip">Flask</span>
-              <span class="chip">SQLite</span>
-              <span class="chip">HTML</span>
-              <span class="chip">CSS</span>
-              <span class="chip">JavaScript</span>
+<div class="flip-card__face flip-card__back">
+              <div class="flip-card__back-inner">
+                <div class="flip-card__back-icon">&#128274;</div>
+                <div class="flip-card__hint">hover to read</div>
+                <h3 class="flip-card__back-title">CyberShield</h3>
+                <p class="flip-card__back-text">
+                  A Flask-powered cybersecurity suite with secure auth, cookie protection,
+                  UPI fraud and ransomware detection, plus an admin dashboard.
+                  Built with Python, Flask, SQLite and a responsive front-end.
+                </p>
+                <div class="flip-card__actions">
+                  <a class="btn btn--primary btn--sm" href="https://cybershield-3-g0n2.onrender.com" target="_blank" rel="noreferrer">Live Demo</a>
+                </div>
+              </div>
             </div>
           </div>
         </article>
-        <article class="card project hover-tilt">
-          <div class="card__body">
-            <div class="project__top">
-              <div>
-                <h3 class="card__title">KrishiConnect</h3>
-                <p class="muted">AI-based agriculture recommendation platform</p>
+        <article class="flip-card project" tabindex="0">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__front card">
+              <div class="card__body">
+                <div class="project__top">
+                  <div>
+                    <h3 class="card__title">KrishiConnect</h3>
+                    <p class="muted">AI-based agriculture recommendation platform</p>
+                  </div>
+                  <a class="badge badge--link" href="https://krishiconnect-smart-digital-agriculture-8.onrender.com" target="_blank" rel="noreferrer">Live Demo</a>
+                </div>
+                <ul class="list list--compact">
+                  <li>Developed an AI-based agriculture recommendation platform.</li>
+                  <li>Integrated crop recommendation using machine learning.</li>
+                  <li>Designed weather and soil information modules.</li>
+                  <li>Built market information dashboard.</li>
+                  <li>Developed user and admin management system.</li>
+                  <li><a href="https://doi.org/10.56975/ijnrd.v11i3.322296">View Research Paper</a></li>
+                  <li><a href="assets/IJNRD2603408.pdf">View Publish Paper</a></li>
+                </ul>
+                <div class="project__tech">
+                  <span class="chip">Python</span>
+                  <span class="chip">Machine Learning</span>
+                  <span class="chip">HTML</span>
+                  <span class="chip">CSS</span>
+                  <span class="chip">JavaScript</span>
+                  <span class="chip">SQLite</span>
+                </div>
               </div>
-              <a class="badge badge--link" href="https://krishiconnect-smart-digital-agriculture-8.onrender.com" target="_blank" rel="noreferrer">Live Demo</a>
             </div>
-            <ul class="list list--compact">
-              <li>Developed an AI-based agriculture recommendation platform.</li>
-              <li>Integrated crop recommendation using machine learning.</li>
-              <li>Designed weather and soil information modules.</li>
-              <li>Built market information dashboard.</li>
-              <li>Developed user and admin management system.</li>
-              <li><a href="https://doi.org/10.56975/ijnrd.v11i3.322296">View Research Paper</a></li>
-              <li><a href="assets/IJNRD2603408.pdf">View Publish Paper</a></li>
-            </ul>
-            <div class="project__tech">
-              <span class="chip">Python</span>
-              <span class="chip">Machine Learning</span>
-              <span class="chip">HTML</span>
-              <span class="chip">CSS</span>
-              <span class="chip">JavaScript</span>
-              <span class="chip">SQLite</span>
+<div class="flip-card__face flip-card__back">
+              <div class="flip-card__back-inner">
+                <div class="flip-card__back-icon">&#127806;</div>
+                <div class="flip-card__hint">hover to read</div>
+                <h3 class="flip-card__back-title">KrishiConnect</h3>
+                <p class="flip-card__back-text">
+                  An AI-powered smart agriculture platform delivering crop recommendations,
+                  weather and soil insights, and market dashboards.
+                  Built with Python, Machine Learning and SQLite.
+                </p>
+                <div class="flip-card__actions">
+                  <a class="btn btn--primary btn--sm" href="https://krishiconnect-smart-digital-agriculture-8.onrender.com" target="_blank" rel="noreferrer">Live Demo</a>
+                  <a class="btn btn--ghost btn--sm" href="https://doi.org/10.56975/ijnrd.v11i3.322296" target="_blank" rel="noreferrer">Research Paper</a>
+                </div>
+              </div>
             </div>
           </div>
         </article>
@@ -246,15 +384,73 @@
         <h2 class="section__title">Research Publication</h2>
         <p class="section__subtitle">Academic impact</p>
       </div>
-      <div class="card card--wide hover-tilt">
-        <div class="card__body">
-          <h3 class="card__title">KrishiConnect: An Intelligent Agriculture Prediction System using AI and Machine Learning</h3>
-          <p>
-            Published research paper describing AI-based crop prediction, weather forecasting,
-            and agricultural recommendation system.
-            <a href="assets/IJNRD 322296_ConfirmationLetter.pdf">View PDF Document</a>
-          </p>
-        </div>
+<div class="grid grid--2 research-grid">
+        <article class="flip-card research" tabindex="0">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__front card">
+              <div class="card__body">
+                <div class="research__tag">Published Paper</div>
+                <h3 class="card__title">KrishiConnect: An Intelligent Agriculture Prediction System using AI and Machine Learning</h3>
+                <p class="lead">
+                  Peer-reviewed research paper describing AI-based crop prediction, weather
+                  forecasting, and agricultural recommendation systems.
+                </p>
+                <div class="research__links">
+                  <a class="btn btn--ghost btn--sm" href="https://doi.org/10.56975/ijnrd.v11i3.322296" target="_blank" rel="noreferrer">View Published Link</a>
+                  <a class="btn btn--ghost btn--sm" href="assets/IJNRD2603408.pdf" target="_blank" rel="noreferrer">View PDF</a>
+                </div>
+              </div>
+            </div>
+            <div class="flip-card__face flip-card__back">
+              <div class="flip-card__back-inner">
+                <div class="flip-card__back-icon">&#128221;</div>
+                <div class="flip-card__hint">hover to read</div>
+                <h3 class="flip-card__back-title">KrishiConnect Paper</h3>
+                <p class="flip-card__back-text">
+                  Published in IJNRD (Vol. 11, Issue 3). Covers ML-driven crop prediction, weather
+                  forecasting and smart agricultural recommendations.
+                </p>
+                <div class="flip-card__actions">
+                  <a class="btn btn--primary btn--sm" href="https://doi.org/10.56975/ijnrd.v11i3.322296" target="_blank" rel="noreferrer">Live Demo / DOI</a>
+                  <a class="btn btn--ghost btn--sm" href="assets/IJNRD2603408.pdf" target="_blank" rel="noreferrer">Download PDF</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="flip-card research" tabindex="0">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__front card">
+              <div class="card__body">
+                <div class="research__tag">Publication Documents</div>
+                <h3 class="card__title">Research Publication &amp; Confirmation Documents</h3>
+                <p class="lead">
+                  Official documents related to the published research — the confirmation letter
+                  and the final published paper file.
+                </p>
+                <div class="research__links">
+                  <a class="btn btn--ghost btn--sm" href="assets/IJNRD2603408.pdf" target="_blank" rel="noreferrer">Published Paper</a>
+                  <a class="btn btn--ghost btn--sm" href="assets/IJNRD 322296_ConfirmationLetter.pdf" target="_blank" rel="noreferrer">Confirmation Letter</a>
+                </div>
+              </div>
+            </div>
+            <div class="flip-card__face flip-card__back">
+              <div class="flip-card__back-inner">
+                <div class="flip-card__back-icon">&#128196;</div>
+                <div class="flip-card__hint">hover to open</div>
+                <h3 class="flip-card__back-title">Documents</h3>
+                <p class="flip-card__back-text">
+                  Access the published research paper and the official IJNRD confirmation letter
+                  directly from your browser.
+                </p>
+                <div class="flip-card__actions">
+                  <a class="btn btn--primary btn--sm" href="assets/IJNRD2603408.pdf" target="_blank" rel="noreferrer">Open Published PDF</a>
+                  <a class="btn btn--ghost btn--sm" href="assets/IJNRD 322296_ConfirmationLetter.pdf" target="_blank" rel="noreferrer">Confirmation Letter</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -266,17 +462,32 @@
       <div class="section__head">
         <h2 class="section__title">Contact</h2>
       </div>
-      <div class="contact">
-        <div class="card hover-tilt">
-          <div class="card__body">
-            <h3 class="card__title">Quick Links</h3>
-            <div class="contact__links">
-              <a class="contact__link" href="mailto:poeace1453@gmail.com">Email</a>
-              <a class="contact__link" href="tel:+919098419249">Phone</a>
-              <a class="contact__link" href="https://www.linkedin.com/in/poeace-dhurandhar" target="_blank" rel="noreferrer">LinkedIn</a>
-              <a class="contact__link" href="https://github.com/Poeace" target="_blank" rel="noreferrer">GitHub</a>
+<div class="contact">
+        <div class="flip-card flip-card--back-first" tabindex="0">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__front card">
+              <div class="card__body">
+                <h3 class="card__title">Quick Links</h3>
+                <div class="contact__links">
+                  <a class="contact__link" href="mailto:poeace1453@gmail.com">Email</a>
+                  <a class="contact__link" href="tel:+919098419249">Phone</a>
+                  <a class="contact__link" href="https://www.linkedin.com/in/poeace-dhurandhar" target="_blank" rel="noreferrer">LinkedIn</a>
+                  <a class="contact__link" href="https://github.com/Poeace" target="_blank" rel="noreferrer">GitHub</a>
+                </div>
+                <p class="muted mt">Available for Python / Backend roles and freelance portfolio-ready work.</p>
+              </div>
             </div>
-            <p class="muted mt">Available for Python / Backend roles and freelance portfolio-ready work.</p>
+            <div class="flip-card__face flip-card__back">
+              <div class="flip-card__back-inner">
+                <div class="flip-card__back-icon">&#9993;</div>
+                <div class="flip-card__hint">hover to flip</div>
+                <h3 class="flip-card__back-title">Let's Connect</h3>
+                <p class="flip-card__back-text">
+                  Open to job opportunities, internships and freelance projects.
+                  Reach out any time — I usually respond quickly.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
         <form class="card form hover-tilt" action="https://api.web3forms.com/submit" method="POST">
@@ -326,10 +537,10 @@
   <!-- ============ TOAST ============ -->
   <div class="message-bar" id="designerToast" role="status" aria-live="polite">
     <div class="message-bar__top">
-      <p class="message-bar__title">🌸 Portfolio Refresh</p>
+      <p class="message-bar__title">&#128187; Blue Night Refresh</p>
       <button class="message-bar__close" id="toastClose" type="button" aria-label="Close message">×</button>
     </div>
-    <p class="message-bar__text">Rose-mauve-indigo palette — #F8B2B2 · #AF719D · #8B639B · #403D88 — elegant & refined.</p>
+    <p class="message-bar__text">Dark navy code theme — neon cyan/blue glow, matrix rain &amp; coding symbols. Hover any card to flip it!</p>
   </div>
 
   <script>
@@ -340,8 +551,63 @@
       toast.classList.add('is-show');
       setTimeout(() => toast.classList.remove('is-show'), 4200);
     });
-    close.addEventListener('click', () => toast.classList.remove('is-show'));
+close.addEventListener('click', () => toast.classList.remove('is-show'));
+
+    // Custom moving cursor (dot + trailing ring)
+    const cursorDot = document.querySelector('.cursor-dot');
+    const cursorRing = document.querySelector('.cursor-ring');
+    if (cursorDot && cursorRing && window.matchMedia('(pointer: fine)').matches) {
+      let mouseX = -100, mouseY = -100;
+      let ringX = -100, ringY = -100;
+      const lerp = 0.16;
+
+      document.addEventListener('mousemove', (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+        cursorDot.style.transform = `translate(${mouseX}px, ${mouseY}px) translate(-50%, -50%)`;
+      });
+
+      (function animateRing() {
+        ringX += (mouseX - ringX) * lerp;
+        ringY += (mouseY - ringY) * lerp;
+        cursorRing.style.transform = `translate(${ringX}px, ${ringY}px) translate(-50%, -50%)`;
+        requestAnimationFrame(animateRing);
+      })();
+    }
+
+    // Matrix code rain
+    (function () {
+      const canvas = document.getElementById('matrixRain');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let w, h;
+      const chars = '01<>/{}[]();$#@%&*+=abcdefXYZλπ';
+      const fontSize = 14;
+      let columns, drops;
+
+      function resize() {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+        columns = Math.floor(w / fontSize);
+        drops = Array(columns).fill(1);
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      function draw() {
+        ctx.fillStyle = 'rgba(4, 7, 15, 0.08)';
+        ctx.fillRect(0, 0, w, h);
+        ctx.font = fontSize + 'px monospace';
+        for (let i = 0; i < drops.length; i++) {
+          const text = chars[Math.floor(Math.random() * chars.length)];
+          ctx.fillStyle = i % 3 === 0 ? '#3EF2A0' : '#00D4FF';
+          ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+          if (drops[i] * fontSize > h && Math.random() > 0.975) drops[i] = 0;
+          drops[i]++;
+        }
+      }
+      setInterval(draw, 50);
+    })();
   </script>
 </body>
 </html>
-
